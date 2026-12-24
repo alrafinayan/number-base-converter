@@ -1,0 +1,17 @@
+{
+  "name": "number-base-converter",
+  "version": "1.0.0",
+  "description": "Convert numbers between binary, octal, decimal and hexadecimal.",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "binary",
+    "hexadecimal",
+    "converter",
+    "education"
+  ],
+  "author": "Al Rafi Nayan",
+  "license": "MIT"
+}
